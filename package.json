@@ -1,4 +1,3 @@
-json
 {
   "name": "sweng-lab3-ci",
   "version": "1.0.0",
@@ -6,7 +5,7 @@ json
     "lint": "eslint .",
     "test": "node --test"
   },
-  "devDependencies":{
+  "devDependencies": {
     "eslint": "^9.0.0"
   }
 }
