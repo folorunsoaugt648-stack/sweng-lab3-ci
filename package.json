@@ -1,0 +1,12 @@
+json
+{
+  "name": "sweng-lab3-ci",
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "eslint .",
+    "test": "node --test"
+  },
+  "devDependencies":{
+    "eslint": "^9.0.0"
+  }
+}
